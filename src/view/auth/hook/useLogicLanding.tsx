@@ -14,11 +14,9 @@ export default function useLogicLanding() {
   const setCart = useLandingStore((state) => state.setCart);
 
   const whatsappNumber = "5491122883245";
-  const message = encodeURIComponent(
-    "¡Hola! Me gustaría consultar cuál es el plato del día de hoy.",
-  );
 
-  const handleConsult = () => {
+  const consultWhatsapp = (text: string) => {
+    const message = encodeURIComponent(text);
     customeAlert({
       title: "Vas a ser redirigido a WhatsApp",
       text: "¿Deseas continuar?",
@@ -37,6 +35,21 @@ export default function useLogicLanding() {
       }
     });
   };
+
+  const handleConsult = () =>
+    consultWhatsapp(
+      "¡Hola! Me gustaría consultar cuál es el plato del día de hoy.",
+    );
+
+  const handleConsultCatering = () =>
+    consultWhatsapp(
+      "¡Hola! Me gustaría consultar por el servicio de catering.",
+    );
+
+  const handleConsultPrepizzas = () =>
+    consultWhatsapp(
+      "¡Hola! Me gustaría consultar el precio por mayor de las prepizzas del César.",
+    );
 
   const method = useForm({
     defaultValues: {
@@ -193,6 +206,8 @@ export default function useLogicLanding() {
     totalCart,
     onDeleteProdCart,
     handleConsult,
+    handleConsultCatering,
+    handleConsultPrepizzas,
     redirectProducts,
   };
 }

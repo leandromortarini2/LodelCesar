@@ -1,4 +1,4 @@
-//region PROX ID 70
+//region PROX ID 71
 //
 //
 //
@@ -200,6 +200,15 @@ export const products = [
   //   img: "https://i.imgur.com/mgHFbun.png",
   //   categoria: "patynesa",
   // },
+  //region prepizzas
+  {
+    id: 70,
+    nombre: "Prepizzas del César",
+    descripcion: "$1.500 c/u. Consultá el precio por mayor",
+    precio: "1500",
+    img: "https://i.ibb.co/fVWPJM4z/Whats-App-Image-2026-12-06-at-12-10-24.jpg",
+    categoria: "prepizzas",
+  },
   //region empanadas
   {
     id: 69,

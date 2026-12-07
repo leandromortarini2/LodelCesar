@@ -54,6 +54,11 @@ export const categories: Category[] = [
     img: "https://i.imgur.com/KBjcRks.jpeg",
   },
   {
+    id: "prepizzas",
+    label: "Prepizzas del César",
+    img: "https://i.ibb.co/hQwCHDr/Whats-App-Image-2026-12-06-at-12-10-04.jpg",
+  },
+  {
     id: "Milanesa Napolitana",
     label: "Milanesa Napolitana",
     img: "https://i.imgur.com/iZCTTPh.jpeg",
